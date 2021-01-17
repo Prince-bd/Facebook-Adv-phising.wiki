@@ -1,0 +1,10 @@
+Welcome to the Facebook-Adv-phising😉[Installation Termux app [Android]
+$gitclone   https://github.com/shravanjerry/FBhack.git
+$cd phishing/
+$chmod 777 start.sh
+$./start.sh
+$./phishing2.sh
+
+
+
+ 
